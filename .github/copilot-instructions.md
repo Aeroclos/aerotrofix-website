@@ -1,0 +1,10 @@
+- Use this file to provide workspace-specific custom instructions to Copilot. For more details, visit https://code.visualstudio.com/docs/copilot/copilot-customization#_use-a-githubcopilotinstructionsmd-file
+- [x] Verify that the copilot-instructions.md file in the .github directory is created.
+- [x] Clarify Project Requirements — Modern website redesign using HTML5, CSS3, JavaScript ES6+, responsive design, and modern animations.
+- [x] Scaffold the Project — Created index.html, styles/main.css, scripts/main.js, and asset directories.
+- [x] Customize the Project — Delivered responsive layout with animations, theming, and interactive forms.
+- [x] Install Required Extensions — No additional VS Code extensions required for this static web project.
+- [x] Compile the Project — Static site with no build step; manual review confirms assets load correctly.
+- [x] Create and Run Task — No automated VS Code tasks required for this workflow.
+- [x] Launch the Project — Launch not requested; site ready for browser preview.
+- [x] Ensure Documentation is Complete — README created and instructions file cleaned.
