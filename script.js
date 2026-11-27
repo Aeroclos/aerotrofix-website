@@ -121,7 +121,7 @@ ready(() => {
             } catch (error) {
                 console.error('Form submission failed', error);
                 submitBtn.textContent = 'Try again';
-                setStatus('We couldn\'t send your request. Please retry or email hello@aerotrofix.com.', 'error');
+                setStatus('We couldn\'t send your request. Please try again later.', 'error');
             } finally {
                 setTimeout(() => {
                     submitBtn.textContent = originalText;
