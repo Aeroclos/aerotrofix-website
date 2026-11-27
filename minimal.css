@@ -122,3 +122,83 @@ body {
         --line: #f2f1ec;
     }
 }
+
+/* Legal / document pages — same square-frame language, taller */
+.mark {
+    color: var(--ink);
+    text-decoration: none;
+}
+
+.doc-body {
+    justify-content: flex-start;
+    padding-top: clamp(1.5rem, 8vh, 5rem);
+    padding-bottom: 3rem;
+}
+
+.doc {
+    width: min(640px, 100%);
+    border: 1px solid var(--line);
+    padding: clamp(1.5rem, 6vw, 3rem);
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    animation: rise 0.9s ease-out both;
+}
+
+.doc__head h1 {
+    font-size: clamp(1.6rem, 5vw, 2.25rem);
+    font-weight: 400;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+}
+
+.doc__head p {
+    margin-top: 0.6rem;
+    font-size: 0.8rem;
+    color: var(--muted);
+}
+
+.doc__text {
+    font-size: 0.92rem;
+    line-height: 1.7;
+}
+
+.doc__text h2 {
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    margin: 2.25rem 0 0.6rem;
+}
+
+.doc__text h2:first-child {
+    margin-top: 0;
+}
+
+.doc__text p,
+.doc__text li {
+    color: var(--muted);
+}
+
+.doc__text p + p {
+    margin-top: 0.6rem;
+}
+
+.doc__text strong {
+    color: var(--ink);
+    font-weight: 500;
+}
+
+.doc__text ul {
+    padding-left: 1.1rem;
+}
+
+.doc__text a {
+    color: var(--ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .doc {
+        animation: none;
+    }
+}
